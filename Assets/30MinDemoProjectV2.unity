@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 45146666}
   - component: {fileID: 45146667}
   - component: {fileID: 45146668}
+  - component: {fileID: 45146669}
   m_Layer: 0
   m_Name: Boss
   m_TagString: Untagged
@@ -168,7 +169,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 5
+  m_Constraints: 4
 --- !u!61 &45146662
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -340,6 +341,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Boss_Attack_1
   BossGameObjectHitBox_1: {fileID: 1706819274}
+  BossHitboxTransform: {fileID: 1134696813}
 --- !u!114 &45146668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -353,6 +355,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Boss_Attack_2
   BossGameObjectHitBox_2: {fileID: 501570723}
+--- !u!114 &45146669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 45146660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ed804921f6a14506b9fa3858375a6bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Boss_Move
+  PlayerTransform: {fileID: 1134696813}
 --- !u!1 &501570723
 GameObject:
   m_ObjectHideFlags: 0
@@ -1285,7 +1300,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1706819275}
   - component: {fileID: 1706819276}
-  - component: {fileID: 1706819277}
   m_Layer: 0
   m_Name: Attack_1_Hitbox
   m_TagString: EnemyAttack
@@ -1363,18 +1377,6 @@ PolygonCollider2D:
       - {x: 0.25685453, y: -0.16737342}
       - {x: 0.1462872, y: -0.020070612}
   m_UseDelaunayMesh: 1
---- !u!114 &1706819277
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1706819274}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0f0942b7b51f2435794f195c89b838bc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::test
 --- !u!1 &1796657049
 GameObject:
   m_ObjectHideFlags: 0
